@@ -1,0 +1,19 @@
+# Visual Studio cache and settings
+.vs/
+
+# Build results
+x64/
+comparewinmerge/x64/
+
+# Compiled objects and logs
+*.obj
+*.log
+*.pdb
+*.ipdb
+*.iobj
+*.pch
+*.tlog
+
+# Unrelated scripts
+*.groovy
+*.changes_sourcepacker

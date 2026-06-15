@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="comparewinmerge/comparewinmerge.vcxproj" Id="1cd621cd-cb9a-4e8f-b966-2ec58e0814a8" />
+</Solution>
